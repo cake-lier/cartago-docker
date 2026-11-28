@@ -1,4 +1,4 @@
-FROM eclipse-temurin:25.0.4_7-jre
+FROM eclipse-temurin:25.0.5.1_2-jre
 
 ENV ENV_NAME=main
 ENV ROOT_NAME=mas
